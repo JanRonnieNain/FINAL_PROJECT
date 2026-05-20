@@ -1,4 +1,4 @@
-# EDS_[StudentNumber]_[Surname]
+# EDS_TUPM_25_3813_Nain
 ### AQU-03: Turbidity vs. Dissolved Oxygen Generation
 **Course:** Computer Programming 1 | Academic Year 2026  
 **Topic:** Turbidity vs. DO Generation (Aquaculture & Hydrobiology — Pillar 3)  
